@@ -1,0 +1,15 @@
+
+# Compiled Java files
+*.class
+
+# Build output
+out/
+bin/
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.tmp
+data/expenses.txt
+**/expenses.txt
